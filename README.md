@@ -1,0 +1,2 @@
+# Fxbot
+Bot XAUSD , EURUSD , GBPUSD
